@@ -74,11 +74,6 @@ data/                Data placeholder; raw data is not included
 - `region-assigner/assign_regions.py` - Python script for region assignment
 - `region-assigner/limits_IT_regions.geojson` - Italian regional boundaries used by the script
 
-## Ownership
-
-This repository presents my individual portfolio version of a commissioned academic business analytics project.
-
-I developed the analytical workflow, model comparison logic, store targeting approach, geospatial analysis, Power BI dashboard structure and business interpretation presented in this repository.
 
 ## Data Note
 
